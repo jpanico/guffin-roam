@@ -1,0 +1,5 @@
+- #SmartBlock GitHub Code
+    - <%SET:ghurl,<%INPUT:GitHub blob URL (optionally ending with a line range like L14-L60)%>%><%NOBLOCKOUTPUT%>
+    - <%GITHUBCODE:<%GET:ghurl%>%>
+        - guffin-meta:: #.rm-g
+            - <%GITHUBCODESOURCE:<%GET:ghurl%>%>
